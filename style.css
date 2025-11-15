@@ -1,0 +1,65 @@
+body{
+    background-color: hsl(204, 43%, 93%) ;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+.parent{
+    max-width: 63%;
+    display: grid;
+    border-radius: 5px;
+    grid-auto-columns: 1fr;
+    grid-template-areas:
+      "box1 box1"
+      "box3 box4";
+}
+.div-1{
+    background-color: white;
+    grid-area:  box1;
+    padding: 1rem;
+}
+.div-2{
+    background-color: hsl(179, 62%, 43%);
+    grid-area: box3;
+    padding: 1rem;
+}
+.div-2 h1{
+    color: white;
+}
+.div-2 p{
+    color: white;
+}
+.div-2 span{
+    color:  hsl(204, 43%, 93%);
+    font-size: 16px;
+    text-align: center;  
+    margin-left: 10px;
+}
+.div-3{
+    background-color:hsl(179, 61%, 52%);
+    grid-area: box4;
+    padding: 1rem;
+}
+.div-3 h1{
+    color: white;
+}
+.div-3 p{
+    color: white;
+}
+.h1-1{
+    color: hsl(179, 61%, 52%);
+}
+.h2-1{
+   color: hsl(71, 73%, 54%);
+}
+.p-1{
+    color:  hsl(218, 22%, 67%);
+}
+.button{
+    background-color: hsl(71, 73%, 54%);
+    border: none;
+    color: hsl(204, 43%, 93%);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
